@@ -1,0 +1,25 @@
+body {
+  font-family: Verdana;
+  background-color: aquamarine;
+  margin: 40px auto;
+}
+
+.card-pic {
+  width: 200px;
+}
+
+.card2 {
+  width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #ddebf8;
+  color: #2b2839;
+  border-bottom: solid 6px #d8cefe;
+}
+.card-info {
+  text-align: center;
+}
